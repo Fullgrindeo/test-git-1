@@ -1,0 +1,211 @@
+/* =============================================
+   styles.css — Estilos del Sistema de Facturación
+   Compartido por: index.html y factura.html
+   Incluye: modo claro, modo oscuro y página inicio
+============================================= */
+
+
+/* ── Reset básico ── */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* ── Estilos base (modo claro) ── */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 30px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+div {
+    margin-bottom: 15px;
+}
+
+
+/* ── Inputs ── */
+input {
+    padding: 6px 10px;
+    margin-right: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: white;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+
+/* ── Botones ── */
+button {
+    padding: 6px 14px;
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #1f6690;
+}
+
+
+/* ── Tabla ── */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 650px;
+    background-color: white;
+    transition: background-color 0.3s;
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+td {
+    padding: 7px 12px;
+    border-bottom: 1px solid #ddd;
+    transition: border-color 0.3s;
+}
+
+
+/* ── Valores de totales ── */
+samp {
+    font-weight: bold;
+    color: #2980b9;
+}
+
+
+/* ── Botón modo oscuro ── */
+#btnModo {
+    background-color: #555;
+    margin-right: 10px;
+}
+
+#btnModo:hover {
+    background-color: #333;
+}
+
+
+/* ── Botón Volver ── */
+a.btn-volver {
+    display: inline-block;
+    padding: 6px 14px;
+    background-color: #888;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+a.btn-volver:hover {
+    background-color: #666;
+}
+
+
+/* ── Página de bienvenida: centrar tarjeta ── */
+body.pagina-inicio {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+.tarjeta {
+    background-color: white;
+    border-radius: 8px;
+    padding: 50px 60px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: background-color 0.3s;
+}
+
+.tarjeta p {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+a.btn-ingresar {
+    display: inline-block;
+    padding: 10px 30px;
+    background-color: #2980b9;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+a.btn-ingresar:hover {
+    background-color: #1f6690;
+}
+
+
+/* =============================================
+   MODO OSCURO
+   Se activa cuando <body> tiene la clase "oscuro"
+============================================= */
+
+body.oscuro {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+}
+
+body.oscuro h1 {
+    color: #90caf9;
+}
+
+body.oscuro input {
+    background-color: #2c2c2c;
+    color: #e0e0e0;
+    border-color: #555;
+}
+
+body.oscuro table {
+    background-color: #2c2c2c;
+}
+
+body.oscuro th {
+    background-color: #1565c0;
+}
+
+body.oscuro td {
+    border-bottom: 1px solid #444;
+}
+
+body.oscuro samp {
+    color: #90caf9;
+}
+
+body.oscuro #btnModo {
+    background-color: #90caf9;
+    color: #1e1e1e;
+}
+
+body.oscuro a.btn-volver {
+    background-color: #444;
+}
+
+body.oscuro .tarjeta {
+    background-color: #2c2c2c;
+}
+
+body.oscuro .tarjeta p {
+    color: #aaa;
+}
